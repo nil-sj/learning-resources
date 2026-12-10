@@ -1,0 +1,60 @@
+{
+  "pages": [
+    {
+      "id": "design",
+      "path": "design.html",
+      "data": "data/design.json",
+      "title": "Design & UX",
+      "description": "Visual inspiration, interfaces and design systems",
+      "icon": "palette"
+    },
+    {
+      "id": "web-development",
+      "path": "web-development.html",
+      "data": "data/web-development.json",
+      "title": "Web Development",
+      "description": "Frontend, full-stack development, frameworks and web tooling",
+      "icon": "book-open"
+    },
+    {
+      "id": "computer-science",
+      "path": "computer-science.html",
+      "data": "data/computer-science.json",
+      "title": "Computer Science",
+      "description": "Programming languages, databases, algorithms and software engineering",
+      "icon": "book-open"
+    },
+    {
+      "id": "maker-lab",
+      "path": "maker-lab.html",
+      "data": "data/maker-lab.json",
+      "title": "Maker Lab",
+      "description": "Self-hosting, smart homes, electronics and practical builds",
+      "icon": "book-open"
+    },
+    {
+      "id": "hobbies",
+      "path": "hobbies.html",
+      "data": "data/hobbies.json",
+      "title": "Hobbies & Arts",
+      "description": "Outdoor pursuits, photography, architecture, crafts and making",
+      "icon": "book-open"
+    },
+    {
+      "id": "humanities",
+      "path": "humanities.html",
+      "data": "data/humanities.json",
+      "title": "Humanities & Culture",
+      "description": "Language, nonfiction books, history, geography and cinema",
+      "icon": "book-open"
+    },
+    {
+      "id": "creative-tools",
+      "path": "creative-tools.html",
+      "data": "data/creative-tools.json",
+      "title": "Creative & Productivity Tools",
+      "description": "Office, Adobe Creative Cloud, Figma and visual production workflows",
+      "icon": "book-open"
+    }
+  ]
+}

@@ -1,0 +1,882 @@
+{
+  "sections": [
+    {
+      "id": "inspiration",
+      "title": "Visual inspiration",
+      "description": "Discover visual directions, layouts and creative approaches",
+      "icon": "sparkles",
+      "resources": [
+        {
+          "name": "Awwwards",
+          "url": "https://www.awwwards.com/",
+          "description": "Award-winning experimental websites, motion and typography",
+          "featured": true,
+          "id": "design-inspiration-1",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "SiteInspire",
+          "url": "https://www.siteinspire.com/",
+          "description": "Curated websites organized by style and subject",
+          "featured": true,
+          "id": "design-inspiration-2",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "Land-book",
+          "url": "https://land-book.com/",
+          "description": "Practical SaaS and business landing pages",
+          "featured": true,
+          "id": "design-inspiration-3",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "Recent (formerly Godly)",
+          "url": "https://recent.design/",
+          "description": "Contemporary digital design and motion",
+          "featured": true,
+          "id": "design-inspiration-4",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "One Page Love",
+          "url": "https://onepagelove.com/",
+          "description": "Landing pages and reusable page sections",
+          "featured": true,
+          "id": "design-inspiration-5",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "CSS Design Awards",
+          "url": "https://www.cssdesignawards.com/",
+          "description": "Creative visual and technical execution",
+          "featured": false,
+          "id": "design-inspiration-6",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "Lapa Ninja",
+          "url": "https://www.lapa.ninja/",
+          "description": "Landing-page inspiration",
+          "featured": false,
+          "id": "design-inspiration-7",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "Behance",
+          "url": "https://www.behance.net/",
+          "description": "Detailed visual design projects and case studies",
+          "featured": false,
+          "id": "design-inspiration-8",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "Dribbble",
+          "url": "https://dribbble.com/",
+          "description": "UI concepts, colors and components",
+          "featured": false,
+          "id": "design-inspiration-9",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "Minimal Gallery",
+          "url": "https://www.minimal.gallery/",
+          "description": "Minimalism and typography",
+          "featured": false,
+          "id": "design-inspiration-10",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        },
+        {
+          "name": "Hover States",
+          "url": "https://www.hoverstat.es/",
+          "description": "Experimental web design",
+          "featured": false,
+          "id": "design-inspiration-11",
+          "type": "website",
+          "tags": [
+            "Visual inspiration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "title": "UI patterns & components",
+      "description": "Study real interfaces, workflows and individual UI elements",
+      "icon": "layout",
+      "resources": [
+        {
+          "name": "Mobbin",
+          "url": "https://mobbin.com/",
+          "description": "Real web and mobile screens and flows",
+          "featured": true,
+          "id": "design-patterns-1",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        },
+        {
+          "name": "Refero",
+          "url": "https://refero.design/",
+          "description": "Real product interfaces and sections",
+          "featured": true,
+          "id": "design-patterns-2",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        },
+        {
+          "name": "The Component Gallery",
+          "url": "https://component.gallery/",
+          "description": "Compare components across design systems",
+          "featured": true,
+          "id": "design-patterns-3",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        },
+        {
+          "name": "UI Patterns",
+          "url": "https://www.ui-patterns.com/",
+          "description": "Established interaction solutions",
+          "featured": true,
+          "id": "design-patterns-4",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        },
+        {
+          "name": "Page Flows",
+          "url": "https://www.pageflows.com/",
+          "description": "Recorded user journeys and flows",
+          "featured": false,
+          "id": "design-patterns-5",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        },
+        {
+          "name": "Navbar Gallery",
+          "url": "https://www.navbar.gallery/",
+          "description": "Headers, menus and navigation",
+          "featured": false,
+          "id": "design-patterns-6",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        },
+        {
+          "name": "Footer Design",
+          "url": "https://www.footer.design/",
+          "description": "Footer layout inspiration",
+          "featured": false,
+          "id": "design-patterns-7",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        },
+        {
+          "name": "Collect UI",
+          "url": "https://collectui.com/",
+          "description": "UI examples categorized by element",
+          "featured": false,
+          "id": "design-patterns-8",
+          "type": "website",
+          "tags": [
+            "UI patterns & components"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principles",
+      "title": "Principles & philosophies",
+      "description": "Understand the why behind effective interfaces",
+      "icon": "compass",
+      "resources": [
+        {
+          "name": "Laws of UX",
+          "url": "https://lawsofux.com/",
+          "description": "Psychology-based UX principles",
+          "featured": true,
+          "id": "design-principles-1",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Refactoring UI",
+          "url": "https://www.refactoringui.com/",
+          "description": "Practical visual design for developers",
+          "featured": true,
+          "id": "design-principles-2",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Every Layout",
+          "url": "https://every-layout.dev/",
+          "description": "Resilient, composable CSS layouts",
+          "featured": true,
+          "id": "design-principles-3",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Nielsen Norman Group",
+          "url": "https://www.nngroup.com/articles/",
+          "description": "Research-backed usability and UX",
+          "featured": true,
+          "id": "design-principles-4",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Atomic Design",
+          "url": "https://atomicdesign.bradfrost.com/",
+          "description": "Building systems from reusable components",
+          "featured": true,
+          "id": "design-principles-5",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Design Principles FTW",
+          "url": "https://www.designprinciplesftw.com/",
+          "description": "Collections of team design principles",
+          "featured": false,
+          "id": "design-principles-6",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Design Better",
+          "url": "https://www.designbetter.co/",
+          "description": "Design systems and product thinking",
+          "featured": false,
+          "id": "design-principles-7",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Smashing Magazine",
+          "url": "https://www.smashingmagazine.com/",
+          "description": "Practical UX, CSS and accessibility",
+          "featured": true,
+          "id": "design-principles-8",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "Inclusive Components",
+          "url": "https://inclusive-components.design/",
+          "description": "Accessible interface patterns",
+          "featured": false,
+          "id": "design-principles-9",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        },
+        {
+          "name": "W3C Web Accessibility Initiative",
+          "url": "https://www.w3.org/WAI/",
+          "description": "Web accessibility standards and guidance",
+          "featured": true,
+          "id": "design-principles-10",
+          "type": "website",
+          "tags": [
+            "Principles & philosophies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Public design systems",
+      "description": "Production-grade patterns, tokens and guidance",
+      "icon": "layers",
+      "resources": [
+        {
+          "name": "Google Material Design 3",
+          "url": "https://m3.material.io/",
+          "description": "Color, elevation, motion and responsive layouts",
+          "featured": true,
+          "id": "design-systems-1",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        },
+        {
+          "name": "IBM Carbon",
+          "url": "https://carbondesignsystem.com/",
+          "description": "Enterprise tables, forms and data-heavy UI",
+          "featured": true,
+          "id": "design-systems-2",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        },
+        {
+          "name": "Microsoft Fluent 2",
+          "url": "https://fluent2.microsoft.design/",
+          "description": "Application components and behavior",
+          "featured": true,
+          "id": "design-systems-3",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        },
+        {
+          "name": "Atlassian Design System",
+          "url": "https://atlassian.design/",
+          "description": "Enterprise navigation and information hierarchy",
+          "featured": true,
+          "id": "design-systems-4",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        },
+        {
+          "name": "GitHub Primer",
+          "url": "https://primer.style/",
+          "description": "Developer-friendly components and tokens",
+          "featured": true,
+          "id": "design-systems-5",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        },
+        {
+          "name": "Shopify Polaris",
+          "url": "https://polaris.shopify.com/",
+          "description": "Complex workflows and content guidance",
+          "featured": false,
+          "id": "design-systems-6",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        },
+        {
+          "name": "GOV.UK Design System",
+          "url": "https://design-system.service.gov.uk/",
+          "description": "Clear, accessible service interfaces",
+          "featured": false,
+          "id": "design-systems-7",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        },
+        {
+          "name": "U.S. Web Design System",
+          "url": "https://designsystem.digital.gov/",
+          "description": "Responsive, accessible public websites",
+          "featured": true,
+          "id": "design-systems-8",
+          "type": "website",
+          "tags": [
+            "Public design systems"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "title": "Build & experiment",
+      "description": "Translate inspiration into HTML, CSS and JavaScript",
+      "icon": "code",
+      "resources": [
+        {
+          "name": "Codrops",
+          "url": "https://tympanus.net/codrops/",
+          "description": "Creative interaction tutorials and experiments",
+          "featured": true,
+          "id": "design-implementation-1",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "CodePen",
+          "url": "https://codepen.io/",
+          "description": "Live HTML/CSS/JS demos",
+          "featured": true,
+          "id": "design-implementation-2",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "CSS-Tricks",
+          "url": "https://css-tricks.com/",
+          "description": "CSS layouts and techniques",
+          "featured": true,
+          "id": "design-implementation-3",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "web.dev",
+          "url": "https://web.dev/",
+          "description": "Browser capabilities, performance and accessibility",
+          "featured": true,
+          "id": "design-implementation-4",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/",
+          "description": "Web platform documentation",
+          "featured": true,
+          "id": "design-implementation-5",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "Frontend Mentor",
+          "url": "https://www.frontendmentor.io/",
+          "description": "Practical UI implementation challenges",
+          "featured": false,
+          "id": "design-implementation-6",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "Josh W. Comeau",
+          "url": "https://www.joshwcomeau.com/",
+          "description": "Interactive CSS explanations",
+          "featured": true,
+          "id": "design-implementation-7",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "Ahmad Shadeed",
+          "url": "https://ishadeed.com/",
+          "description": "Deep responsive layout and CSS analysis",
+          "featured": true,
+          "id": "design-implementation-8",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "Patterns.dev",
+          "url": "https://www.patterns.dev/",
+          "description": "Front-end architecture and performance",
+          "featured": false,
+          "id": "design-implementation-9",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        },
+        {
+          "name": "GSAP",
+          "url": "https://gsap.com/",
+          "description": "Animation tools and techniques",
+          "featured": false,
+          "id": "design-implementation-10",
+          "type": "website",
+          "tags": [
+            "Build & experiment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "title": "Books & ebooks",
+      "description": "Build durable visual and interaction design instincts",
+      "icon": "book",
+      "resources": [
+        {
+          "name": "Refactoring UI — book",
+          "url": "https://www.refactoringui.com/",
+          "description": "Adam Wathan & Steve Schoger · Practical visual design",
+          "featured": true,
+          "id": "design-books-1",
+          "type": "book",
+          "tags": [
+            "Books & ebooks"
+          ]
+        },
+        {
+          "name": "Don’t Make Me Think, Revisited",
+          "url": "https://www.sensible.com/dmmt.html",
+          "description": "Steve Krug · Intuitive navigation and usability",
+          "featured": true,
+          "id": "design-books-2",
+          "type": "book",
+          "tags": [
+            "Books & ebooks"
+          ]
+        },
+        {
+          "name": "The Design of Everyday Things",
+          "url": "https://www.nngroup.com/books/design-everyday-things-revised/",
+          "description": "Don Norman · Affordances, feedback and mental models",
+          "featured": true,
+          "id": "design-books-3",
+          "type": "book",
+          "tags": [
+            "Books & ebooks"
+          ]
+        },
+        {
+          "name": "Designing Interfaces",
+          "url": "https://www.oreilly.com/library/view/designing-interfaces-3rd/9781492051954/",
+          "description": "Jenifer Tidwell et al. · Interface pattern catalog",
+          "featured": true,
+          "id": "design-books-4",
+          "type": "book",
+          "tags": [
+            "Books & ebooks"
+          ]
+        },
+        {
+          "name": "Thinking with Type",
+          "url": "https://thinkingwithtype.com/",
+          "description": "Ellen Lupton · Typography and composition",
+          "featured": true,
+          "id": "design-books-5",
+          "type": "book",
+          "tags": [
+            "Books & ebooks"
+          ]
+        },
+        {
+          "name": "Practical Typography",
+          "url": "https://practicaltypography.com/",
+          "description": "Matthew Butterick · Free online typography book",
+          "featured": true,
+          "id": "design-books-6",
+          "type": "book",
+          "tags": [
+            "Books & ebooks"
+          ]
+        },
+        {
+          "name": "Atomic Design — online book",
+          "url": "https://atomicdesign.bradfrost.com/",
+          "description": "Brad Frost · Free online design systems book",
+          "featured": false,
+          "id": "design-books-7",
+          "type": "book",
+          "tags": [
+            "Books & ebooks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Newsletters & communities",
+      "description": "Keep your inspiration and practice current",
+      "icon": "users",
+      "resources": [
+        {
+          "name": "Sidebar",
+          "url": "https://sidebar.io/",
+          "description": "Curated daily design links",
+          "featured": true,
+          "id": "design-community-1",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "name": "Smashing Newsletter",
+          "url": "https://www.smashingmagazine.com/the-smashing-newsletter/",
+          "description": "Design and front-end newsletter",
+          "featured": true,
+          "id": "design-community-2",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "name": "Codrops — updates",
+          "url": "https://tympanus.net/codrops/",
+          "description": "Creative web design ideas and experiments",
+          "featured": false,
+          "id": "design-community-3",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "name": "r/web_design",
+          "url": "https://www.reddit.com/r/web_design/",
+          "description": "Web design feedback and discussion",
+          "featured": true,
+          "id": "design-community-4",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "name": "r/UI_Design",
+          "url": "https://www.reddit.com/r/UI_Design/",
+          "description": "UI critique and discussion",
+          "featured": false,
+          "id": "design-community-5",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "name": "r/Frontend",
+          "url": "https://www.reddit.com/r/Frontend/",
+          "description": "Front-end engineering community",
+          "featured": false,
+          "id": "design-community-6",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "name": "Design Systems",
+          "url": "https://www.designsystems.com/",
+          "description": "Scalable interface design thinking",
+          "featured": false,
+          "id": "design-community-7",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "name": "Design Resources for Developers",
+          "url": "https://designresources.dev/design-systems-and-style-guides",
+          "description": "Index of design systems and style guides",
+          "featured": true,
+          "id": "design-community-8",
+          "type": "website",
+          "tags": [
+            "Newsletters & communities"
+          ]
+        },
+        {
+          "id": "design-channel-1",
+          "name": "DesignCourse",
+          "url": "https://www.youtube.com/@DesignCourse",
+          "description": "UI design and frontend implementation",
+          "type": "youtube-channel",
+          "tags": [
+            "YouTube",
+            "UI design"
+          ],
+          "featured": false
+        },
+        {
+          "id": "design-channel-2",
+          "name": "Kevin Powell",
+          "url": "https://www.youtube.com/@KevinPowell",
+          "description": "CSS layout and responsive design",
+          "type": "youtube-channel",
+          "tags": [
+            "YouTube",
+            "UI design"
+          ],
+          "featured": false
+        }
+      ]
+    }
+  ],
+  "styles": [
+    {
+      "name": "Swiss / International",
+      "description": "Structured grids, typographic hierarchy and precision",
+      "use": "Corporate content, editorial layouts",
+      "avoid": "Avoid rigid layouts that fail on smaller screens"
+    },
+    {
+      "name": "Minimalism",
+      "description": "Whitespace, restrained palettes and clear hierarchy",
+      "use": "Documentation, professional landing pages",
+      "avoid": "Avoid removing necessary cues or information"
+    },
+    {
+      "name": "Neo-brutalism",
+      "description": "Heavy outlines, vivid color and expressive geometry",
+      "use": "Campaigns and playful microsites",
+      "avoid": "Avoid when a calm enterprise tone is essential"
+    },
+    {
+      "name": "Glassmorphism",
+      "description": "Translucency, blur and layered surfaces",
+      "use": "Limited decorative accents",
+      "avoid": "Avoid low contrast and excessive blur"
+    },
+    {
+      "name": "Bento Grid",
+      "description": "Mixed-size modular content cards",
+      "use": "Dashboards, resource indexes and feature summaries",
+      "avoid": "Avoid arbitrary card sizes without hierarchy"
+    },
+    {
+      "name": "Editorial Design",
+      "description": "Large typography and magazine-like composition",
+      "use": "Stories, articles and thought leadership",
+      "avoid": "Avoid sacrificing scanability"
+    },
+    {
+      "name": "Neumorphism",
+      "description": "Soft shadows and recessed surfaces",
+      "use": "Visual exploration and small decorative details",
+      "avoid": "Avoid ambiguous buttons and low-contrast controls"
+    },
+    {
+      "name": "Dark UI",
+      "description": "Dark surfaces and carefully tuned contrast",
+      "use": "Tools, dashboards and developer-oriented pages",
+      "avoid": "Avoid assuming dark mode is universally easier"
+    },
+    {
+      "name": "Skeuomorphism",
+      "description": "Familiar physical-world cues",
+      "use": "Interfaces where metaphor helps comprehension",
+      "avoid": "Avoid distracting imitation"
+    },
+    {
+      "name": "Flat Design",
+      "description": "Simple shapes and minimal visual depth",
+      "use": "Functional, lightweight interfaces",
+      "avoid": "Avoid weak affordances"
+    },
+    {
+      "name": "Material Design",
+      "description": "Systematic surfaces, motion and hierarchy",
+      "use": "Consistent multi-component applications",
+      "avoid": "Avoid blindly copying a system"
+    },
+    {
+      "name": "Claymorphism",
+      "description": "Rounded, inflated 3D-like elements",
+      "use": "Friendly marketing illustrations and playful UI",
+      "avoid": "Avoid reducing legibility"
+    },
+    {
+      "name": "Retro-futurism",
+      "description": "Nostalgic technological visual language",
+      "use": "Creative branding and campaigns",
+      "avoid": "Avoid novelty that obscures tasks"
+    },
+    {
+      "name": "Y2K Aesthetics",
+      "description": "Glossy, colorful early-web motifs",
+      "use": "Nostalgia-driven campaigns",
+      "avoid": "Avoid inaccessible decorative overload"
+    },
+    {
+      "name": "Organic Design",
+      "description": "Fluid shapes and natural forms",
+      "use": "Lifestyle and human-centered storytelling",
+      "avoid": "Avoid irregularity that hurts alignment"
+    },
+    {
+      "name": "Kinetic Typography",
+      "description": "Animated type and expressive transitions",
+      "use": "Hero moments and storytelling",
+      "avoid": "Avoid motion without reduced-motion support"
+    },
+    {
+      "name": "Asymmetrical Layouts",
+      "description": "Intentional off-grid visual balance",
+      "use": "Editorial and brand-led pages",
+      "avoid": "Avoid confusing reading order"
+    },
+    {
+      "name": "Maximalism",
+      "description": "Dense, expressive color and detail",
+      "use": "Art-directed campaigns",
+      "avoid": "Avoid overwhelming information-heavy tools"
+    }
+  ],
+  "page": {
+    "id": "design",
+    "title": "Design & UX",
+    "subtitle": "Visual inspiration, interface patterns, design principles, systems, implementation, books and communities.",
+    "icon": "palette"
+  }
+}

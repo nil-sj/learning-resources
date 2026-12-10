@@ -1,0 +1,285 @@
+{
+  "sections": [
+    {
+      "id": "creative-tools-1",
+      "title": "Microsoft Office",
+      "description": "Curated references for microsoft office.",
+      "resources": [
+        {
+          "id": "creative-tools-1-1",
+          "name": "Microsoft 365 Training",
+          "url": "https://support.microsoft.com/en-us/training",
+          "description": "Official Word, Excel and PowerPoint training",
+          "type": "course",
+          "tags": [
+            "Microsoft Office",
+            "course"
+          ],
+          "featured": true
+        },
+        {
+          "id": "creative-tools-1-2",
+          "name": "Exceljet",
+          "url": "https://exceljet.net/",
+          "description": "Excel formulas and examples",
+          "type": "reference",
+          "tags": [
+            "Microsoft Office",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-1-3",
+          "name": "Microsoft Excel Help",
+          "url": "https://support.microsoft.com/en-us/excel",
+          "description": "Excel guides and troubleshooting",
+          "type": "documentation",
+          "tags": [
+            "Microsoft Office",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-1-4",
+          "name": "Microsoft Word Help",
+          "url": "https://support.microsoft.com/en-us/word",
+          "description": "Word formatting and document features",
+          "type": "documentation",
+          "tags": [
+            "Microsoft Office",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-1-5",
+          "name": "Microsoft PowerPoint Help",
+          "url": "https://support.microsoft.com/en-us/powerpoint",
+          "description": "PowerPoint features and presentation guidance",
+          "type": "documentation",
+          "tags": [
+            "Microsoft Office",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-1-6",
+          "name": "Leila Gharani",
+          "url": "https://www.youtube.com/@LeilaGharani",
+          "description": "Excel, Office and productivity tutorials",
+          "type": "youtube-channel",
+          "tags": [
+            "Microsoft Office",
+            "youtube-channel"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "creative-tools-2",
+      "title": "Adobe Creative Cloud",
+      "description": "Curated references for adobe creative cloud.",
+      "resources": [
+        {
+          "id": "creative-tools-2-1",
+          "name": "Adobe Learn",
+          "url": "https://www.adobe.com/learn",
+          "description": "Creative Cloud learning resources",
+          "type": "course",
+          "tags": [
+            "Adobe Creative Cloud",
+            "course"
+          ],
+          "featured": true
+        },
+        {
+          "id": "creative-tools-2-2",
+          "name": "Photoshop Tutorials",
+          "url": "https://helpx.adobe.com/photoshop/tutorials.html",
+          "description": "Photoshop techniques and workflows",
+          "type": "course",
+          "tags": [
+            "Adobe Creative Cloud",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-2-3",
+          "name": "Illustrator Tutorials",
+          "url": "https://helpx.adobe.com/illustrator/tutorials.html",
+          "description": "Vector illustration and design",
+          "type": "course",
+          "tags": [
+            "Adobe Creative Cloud",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-2-4",
+          "name": "InDesign Tutorials",
+          "url": "https://helpx.adobe.com/indesign/tutorials.html",
+          "description": "Publication and layout design",
+          "type": "course",
+          "tags": [
+            "Adobe Creative Cloud",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-2-5",
+          "name": "Premiere Pro Tutorials",
+          "url": "https://helpx.adobe.com/premiere-pro/tutorials.html",
+          "description": "Video editing and post-production",
+          "type": "course",
+          "tags": [
+            "Adobe Creative Cloud",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-2-6",
+          "name": "After Effects Tutorials",
+          "url": "https://helpx.adobe.com/after-effects/tutorials.html",
+          "description": "Motion graphics and compositing",
+          "type": "course",
+          "tags": [
+            "Adobe Creative Cloud",
+            "course"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "creative-tools-3",
+      "title": "Figma & interface design tools",
+      "description": "Curated references for figma & interface design tools.",
+      "resources": [
+        {
+          "id": "creative-tools-3-1",
+          "name": "Figma Learn",
+          "url": "https://help.figma.com/",
+          "description": "Figma help and product learning",
+          "type": "documentation",
+          "tags": [
+            "Figma & interface design tools",
+            "documentation"
+          ],
+          "featured": true
+        },
+        {
+          "id": "creative-tools-3-2",
+          "name": "Figma Community",
+          "url": "https://www.figma.com/community",
+          "description": "Templates, components and design resources",
+          "type": "community",
+          "tags": [
+            "Figma & interface design tools",
+            "community"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-3-3",
+          "name": "Penpot",
+          "url": "https://penpot.app/",
+          "description": "Open-source interface design platform",
+          "type": "tool",
+          "tags": [
+            "Figma & interface design tools",
+            "tool"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-3-4",
+          "name": "Coolors",
+          "url": "https://coolors.co/",
+          "description": "Color palette generator",
+          "type": "tool",
+          "tags": [
+            "Figma & interface design tools",
+            "tool"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-3-5",
+          "name": "Google Fonts",
+          "url": "https://fonts.google.com/",
+          "description": "Open-source fonts and typography browsing",
+          "type": "tool",
+          "tags": [
+            "Figma & interface design tools",
+            "tool"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "creative-tools-4",
+      "title": "Productivity & knowledge workflows",
+      "description": "Curated references for productivity & knowledge workflows.",
+      "resources": [
+        {
+          "id": "creative-tools-4-1",
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/training/",
+          "description": "Technology and Microsoft product learning",
+          "type": "course",
+          "tags": [
+            "Productivity & knowledge workflows",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-4-2",
+          "name": "Notion Guides",
+          "url": "https://www.notion.com/help/guides",
+          "description": "Workspace and documentation guides",
+          "type": "course",
+          "tags": [
+            "Productivity & knowledge workflows",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-4-3",
+          "name": "Obsidian Help",
+          "url": "https://help.obsidian.md/",
+          "description": "Local-first knowledge management documentation",
+          "type": "documentation",
+          "tags": [
+            "Productivity & knowledge workflows",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "creative-tools-4-4",
+          "name": "Canva Design School",
+          "url": "https://www.canva.com/designschool/",
+          "description": "Practical visual design tutorials",
+          "type": "course",
+          "tags": [
+            "Productivity & knowledge workflows",
+            "course"
+          ],
+          "featured": false
+        }
+      ]
+    }
+  ],
+  "styles": []
+}

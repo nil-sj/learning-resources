@@ -1,0 +1,359 @@
+{
+  "sections": [
+    {
+      "id": "hobbies-1",
+      "title": "Badminton & movement",
+      "description": "Curated references for badminton & movement.",
+      "resources": [
+        {
+          "id": "hobbies-1-1",
+          "name": "Badminton World Federation",
+          "url": "https://bwfbadminton.com/",
+          "description": "Badminton news and professional competitions",
+          "type": "reference",
+          "tags": [
+            "Badminton & movement",
+            "reference"
+          ],
+          "featured": true
+        },
+        {
+          "id": "hobbies-1-2",
+          "name": "BWF TV",
+          "url": "https://www.youtube.com/@bwftv",
+          "description": "Official badminton match videos",
+          "type": "youtube-channel",
+          "tags": [
+            "Badminton & movement",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-1-3",
+          "name": "Badminton Insight",
+          "url": "https://www.youtube.com/@BadmintonInsight",
+          "description": "Badminton techniques and training",
+          "type": "youtube-channel",
+          "tags": [
+            "Badminton & movement",
+            "youtube-channel"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "hobbies-2",
+      "title": "Hiking, camping & bushcraft",
+      "description": "Curated references for hiking, camping & bushcraft.",
+      "resources": [
+        {
+          "id": "hobbies-2-1",
+          "name": "AllTrails",
+          "url": "https://www.alltrails.com/",
+          "description": "Trail discovery and community reviews",
+          "type": "tool",
+          "tags": [
+            "Hiking, camping & bushcraft",
+            "tool"
+          ],
+          "featured": true
+        },
+        {
+          "id": "hobbies-2-2",
+          "name": "REI Expert Advice",
+          "url": "https://www.rei.com/learn",
+          "description": "Outdoor skills and gear guides",
+          "type": "course",
+          "tags": [
+            "Hiking, camping & bushcraft",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-2-3",
+          "name": "Leave No Trace",
+          "url": "https://lnt.org/",
+          "description": "Responsible outdoor recreation principles",
+          "type": "reference",
+          "tags": [
+            "Hiking, camping & bushcraft",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-2-4",
+          "name": "National Park Service",
+          "url": "https://www.nps.gov/",
+          "description": "Parks, trails and visitor information",
+          "type": "reference",
+          "tags": [
+            "Hiking, camping & bushcraft",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-2-5",
+          "name": "Bushcraft USA",
+          "url": "https://bushcraftusa.com/forum/",
+          "description": "Bushcraft discussion community",
+          "type": "community",
+          "tags": [
+            "Hiking, camping & bushcraft",
+            "community"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "hobbies-3",
+      "title": "Photography",
+      "description": "Curated references for photography.",
+      "resources": [
+        {
+          "id": "hobbies-3-1",
+          "name": "Cambridge in Colour",
+          "url": "https://www.cambridgeincolour.com/",
+          "description": "Photography concepts and tutorials",
+          "type": "course",
+          "tags": [
+            "Photography",
+            "course"
+          ],
+          "featured": true
+        },
+        {
+          "id": "hobbies-3-2",
+          "name": "DPReview",
+          "url": "https://www.dpreview.com/",
+          "description": "Camera and photography reviews",
+          "type": "reference",
+          "tags": [
+            "Photography",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-3-3",
+          "name": "Adobe Lightroom Learn",
+          "url": "https://helpx.adobe.com/lightroom/tutorials.html",
+          "description": "Lightroom photo editing tutorials",
+          "type": "course",
+          "tags": [
+            "Photography",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-3-4",
+          "name": "Mango Street",
+          "url": "https://www.youtube.com/@MangoStreet",
+          "description": "Photography and editing videos",
+          "type": "youtube-channel",
+          "tags": [
+            "Photography",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-3-5",
+          "name": "The Art of Photography",
+          "url": "https://www.youtube.com/@theartofphotography",
+          "description": "Photography technique and visual culture",
+          "type": "youtube-channel",
+          "tags": [
+            "Photography",
+            "youtube-channel"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "hobbies-4",
+      "title": "Architecture & interiors",
+      "description": "Curated references for architecture & interiors.",
+      "resources": [
+        {
+          "id": "hobbies-4-1",
+          "name": "ArchDaily",
+          "url": "https://www.archdaily.com/",
+          "description": "Architecture projects and analysis",
+          "type": "inspiration",
+          "tags": [
+            "Architecture & interiors",
+            "inspiration"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-4-2",
+          "name": "Dezeen",
+          "url": "https://www.dezeen.com/",
+          "description": "Architecture and design reporting",
+          "type": "inspiration",
+          "tags": [
+            "Architecture & interiors",
+            "inspiration"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-4-3",
+          "name": "Dwell",
+          "url": "https://www.dwell.com/",
+          "description": "Residential architecture and interiors",
+          "type": "inspiration",
+          "tags": [
+            "Architecture & interiors",
+            "inspiration"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-4-4",
+          "name": "Apartment Therapy",
+          "url": "https://www.apartmenttherapy.com/",
+          "description": "Home interiors and organization",
+          "type": "inspiration",
+          "tags": [
+            "Architecture & interiors",
+            "inspiration"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-4-5",
+          "name": "Smarthistory",
+          "url": "https://smarthistory.org/",
+          "description": "Art and architectural history",
+          "type": "course",
+          "tags": [
+            "Architecture & interiors",
+            "course"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "hobbies-5",
+      "title": "Woodworking & crafts",
+      "description": "Curated references for woodworking & crafts.",
+      "resources": [
+        {
+          "id": "hobbies-5-1",
+          "name": "Woodworking for Mere Mortals",
+          "url": "https://woodworkingformeremortals.com/",
+          "description": "Accessible woodworking projects",
+          "type": "course",
+          "tags": [
+            "Woodworking & crafts",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-5-2",
+          "name": "Fine Woodworking",
+          "url": "https://www.finewoodworking.com/",
+          "description": "Woodworking techniques and projects",
+          "type": "reference",
+          "tags": [
+            "Woodworking & crafts",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-5-3",
+          "name": "Instructables Craft",
+          "url": "https://www.instructables.com/craft/",
+          "description": "Paper, cardboard and other craft projects",
+          "type": "community",
+          "tags": [
+            "Woodworking & crafts",
+            "community"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-5-4",
+          "name": "Origami Resource Center",
+          "url": "https://www.origami-resource-center.com/",
+          "description": "Paper folding techniques and references",
+          "type": "reference",
+          "tags": [
+            "Woodworking & crafts",
+            "reference"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "hobbies-6",
+      "title": "Graphic design & visual arts",
+      "description": "Curated references for graphic design & visual arts.",
+      "resources": [
+        {
+          "id": "hobbies-6-1",
+          "name": "Behance",
+          "url": "https://www.behance.net/",
+          "description": "Graphic design and creative portfolio inspiration",
+          "type": "inspiration",
+          "tags": [
+            "Graphic design & visual arts",
+            "inspiration"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-6-2",
+          "name": "Adobe Color",
+          "url": "https://color.adobe.com/",
+          "description": "Color harmonies and palette exploration",
+          "type": "tool",
+          "tags": [
+            "Graphic design & visual arts",
+            "tool"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-6-3",
+          "name": "Google Arts & Culture",
+          "url": "https://artsandculture.google.com/",
+          "description": "Art, collections and cultural history",
+          "type": "reference",
+          "tags": [
+            "Graphic design & visual arts",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "hobbies-6-4",
+          "name": "The Met Collection",
+          "url": "https://www.metmuseum.org/art/collection",
+          "description": "Artworks and historical context",
+          "type": "reference",
+          "tags": [
+            "Graphic design & visual arts",
+            "reference"
+          ],
+          "featured": false
+        }
+      ]
+    }
+  ],
+  "styles": []
+}

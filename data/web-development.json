@@ -1,0 +1,479 @@
+{
+  "sections": [
+    {
+      "id": "web-development-1",
+      "title": "Foundations & browser platform",
+      "description": "Curated references for foundations & browser platform.",
+      "resources": [
+        {
+          "id": "web-development-1-1",
+          "name": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/",
+          "description": "Reference for HTML, CSS, JavaScript and browser APIs",
+          "type": "documentation",
+          "tags": [
+            "Foundations & browser platform",
+            "documentation"
+          ],
+          "featured": true
+        },
+        {
+          "id": "web-development-1-2",
+          "name": "web.dev",
+          "url": "https://web.dev/",
+          "description": "Google guidance on performance, accessibility and modern web capabilities",
+          "type": "documentation",
+          "tags": [
+            "Foundations & browser platform",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-1-3",
+          "name": "JavaScript.info",
+          "url": "https://javascript.info/",
+          "description": "In-depth JavaScript tutorials from fundamentals to advanced topics",
+          "type": "course",
+          "tags": [
+            "Foundations & browser platform",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-1-4",
+          "name": "TypeScript Handbook",
+          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "description": "Official TypeScript language guide",
+          "type": "documentation",
+          "tags": [
+            "Foundations & browser platform",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-1-5",
+          "name": "Can I Use",
+          "url": "https://caniuse.com/",
+          "description": "Browser support tables for web platform features",
+          "type": "tool",
+          "tags": [
+            "Foundations & browser platform",
+            "tool"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-1-6",
+          "name": "Frontend Masters",
+          "url": "https://frontendmasters.com/",
+          "description": "In-depth courses on modern frontend engineering",
+          "type": "course",
+          "tags": [
+            "Foundations & browser platform",
+            "course"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "web-development-2",
+      "title": "React & mobile",
+      "description": "Curated references for react & mobile.",
+      "resources": [
+        {
+          "id": "web-development-2-1",
+          "name": "React Documentation",
+          "url": "https://react.dev/",
+          "description": "Official React learning and API reference",
+          "type": "documentation",
+          "tags": [
+            "React & mobile",
+            "documentation"
+          ],
+          "featured": true
+        },
+        {
+          "id": "web-development-2-2",
+          "name": "React Native",
+          "url": "https://reactnative.dev/",
+          "description": "Official cross-platform native app development docs",
+          "type": "documentation",
+          "tags": [
+            "React & mobile",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-2-3",
+          "name": "Expo",
+          "url": "https://docs.expo.dev/",
+          "description": "React Native development platform and guides",
+          "type": "documentation",
+          "tags": [
+            "React & mobile",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-2-4",
+          "name": "Next.js",
+          "url": "https://nextjs.org/docs",
+          "description": "React framework for full-stack applications",
+          "type": "documentation",
+          "tags": [
+            "React & mobile",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-2-5",
+          "name": "React Router",
+          "url": "https://reactrouter.com/",
+          "description": "Routing for React applications",
+          "type": "documentation",
+          "tags": [
+            "React & mobile",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-2-6",
+          "name": "TanStack Query",
+          "url": "https://tanstack.com/query/latest",
+          "description": "Asynchronous state and server data utilities",
+          "type": "documentation",
+          "tags": [
+            "React & mobile",
+            "documentation"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "web-development-3",
+      "title": "CSS & component libraries",
+      "description": "Curated references for css & component libraries.",
+      "resources": [
+        {
+          "id": "web-development-3-1",
+          "name": "Bootstrap",
+          "url": "https://getbootstrap.com/",
+          "description": "Responsive UI framework and component reference",
+          "type": "documentation",
+          "tags": [
+            "CSS & component libraries",
+            "documentation"
+          ],
+          "featured": true
+        },
+        {
+          "id": "web-development-3-2",
+          "name": "Tailwind CSS",
+          "url": "https://tailwindcss.com/docs",
+          "description": "Utility-first CSS documentation",
+          "type": "documentation",
+          "tags": [
+            "CSS & component libraries",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-3-3",
+          "name": "Material UI",
+          "url": "https://mui.com/material-ui/",
+          "description": "React components implementing Material Design",
+          "type": "documentation",
+          "tags": [
+            "CSS & component libraries",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-3-4",
+          "name": "shadcn/ui",
+          "url": "https://ui.shadcn.com/",
+          "description": "Customizable component patterns and examples",
+          "type": "documentation",
+          "tags": [
+            "CSS & component libraries",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-3-5",
+          "name": "Sass",
+          "url": "https://sass-lang.com/documentation/",
+          "description": "CSS preprocessor documentation",
+          "type": "documentation",
+          "tags": [
+            "CSS & component libraries",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-3-6",
+          "name": "Open Props",
+          "url": "https://open-props.style/",
+          "description": "Reusable CSS design tokens",
+          "type": "tool",
+          "tags": [
+            "CSS & component libraries",
+            "tool"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "web-development-4",
+      "title": "Backend, APIs & full stack",
+      "description": "Curated references for backend, apis & full stack.",
+      "resources": [
+        {
+          "id": "web-development-4-1",
+          "name": "Node.js",
+          "url": "https://nodejs.org/en/learn",
+          "description": "Node.js documentation and learning material",
+          "type": "documentation",
+          "tags": [
+            "Backend, APIs & full stack",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-4-2",
+          "name": "Express",
+          "url": "https://expressjs.com/",
+          "description": "Minimal Node.js web framework",
+          "type": "documentation",
+          "tags": [
+            "Backend, APIs & full stack",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-4-3",
+          "name": "Spring Boot",
+          "url": "https://spring.io/projects/spring-boot",
+          "description": "Java application and web service framework",
+          "type": "documentation",
+          "tags": [
+            "Backend, APIs & full stack",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-4-4",
+          "name": "Spring Guides",
+          "url": "https://spring.io/guides",
+          "description": "Hands-on Java Spring tutorials",
+          "type": "course",
+          "tags": [
+            "Backend, APIs & full stack",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-4-5",
+          "name": "MongoDB Developer Center",
+          "url": "https://www.mongodb.com/developer/",
+          "description": "MongoDB and MERN-oriented learning",
+          "type": "course",
+          "tags": [
+            "Backend, APIs & full stack",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-4-6",
+          "name": "Postman Learning Center",
+          "url": "https://learning.postman.com/",
+          "description": "API testing and collaboration documentation",
+          "type": "documentation",
+          "tags": [
+            "Backend, APIs & full stack",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-4-7",
+          "name": "Full Stack Open",
+          "url": "https://fullstackopen.com/en/",
+          "description": "Modern full-stack React and Node course",
+          "type": "course",
+          "tags": [
+            "Backend, APIs & full stack",
+            "course"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "web-development-5",
+      "title": "Testing, deployment & tooling",
+      "description": "Curated references for testing, deployment & tooling.",
+      "resources": [
+        {
+          "id": "web-development-5-1",
+          "name": "Vite",
+          "url": "https://vite.dev/guide/",
+          "description": "Modern development and build tooling",
+          "type": "documentation",
+          "tags": [
+            "Testing, deployment & tooling",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-5-2",
+          "name": "Vitest",
+          "url": "https://vitest.dev/guide/",
+          "description": "JavaScript and TypeScript testing",
+          "type": "documentation",
+          "tags": [
+            "Testing, deployment & tooling",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-5-3",
+          "name": "Playwright",
+          "url": "https://playwright.dev/",
+          "description": "End-to-end browser automation testing",
+          "type": "documentation",
+          "tags": [
+            "Testing, deployment & tooling",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-5-4",
+          "name": "Chrome DevTools",
+          "url": "https://developer.chrome.com/docs/devtools/",
+          "description": "Browser debugging and performance tools",
+          "type": "documentation",
+          "tags": [
+            "Testing, deployment & tooling",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-5-5",
+          "name": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions",
+          "description": "CI and automation workflows",
+          "type": "documentation",
+          "tags": [
+            "Testing, deployment & tooling",
+            "documentation"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-5-6",
+          "name": "Drupal Documentation",
+          "url": "https://www.drupal.org/docs",
+          "description": "Drupal site building and development reference",
+          "type": "documentation",
+          "tags": [
+            "Testing, deployment & tooling",
+            "documentation"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "web-development-6",
+      "title": "YouTube channels",
+      "description": "Curated references for youtube channels.",
+      "resources": [
+        {
+          "id": "web-development-6-1",
+          "name": "Kevin Powell",
+          "url": "https://www.youtube.com/@KevinPowell",
+          "description": "Practical CSS and responsive design",
+          "type": "youtube-channel",
+          "tags": [
+            "YouTube channels",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-6-2",
+          "name": "Web Dev Simplified",
+          "url": "https://www.youtube.com/@WebDevSimplified",
+          "description": "Modern JavaScript and frontend concepts",
+          "type": "youtube-channel",
+          "tags": [
+            "YouTube channels",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-6-3",
+          "name": "Traversy Media",
+          "url": "https://www.youtube.com/@TraversyMedia",
+          "description": "Frontend and full-stack development tutorials",
+          "type": "youtube-channel",
+          "tags": [
+            "YouTube channels",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-6-4",
+          "name": "Fireship",
+          "url": "https://www.youtube.com/@Fireship",
+          "description": "Concise explanations of web technologies",
+          "type": "youtube-channel",
+          "tags": [
+            "YouTube channels",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "web-development-6-5",
+          "name": "freeCodeCamp",
+          "url": "https://www.youtube.com/@freecodecamp",
+          "description": "Long-form programming and web courses",
+          "type": "youtube-channel",
+          "tags": [
+            "YouTube channels",
+            "youtube-channel"
+          ],
+          "featured": false
+        }
+      ]
+    }
+  ],
+  "styles": []
+}

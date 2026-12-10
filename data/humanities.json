@@ -1,0 +1,376 @@
+{
+  "sections": [
+    {
+      "id": "humanities-1",
+      "title": "English & language learning",
+      "description": "Curated references for english & language learning.",
+      "resources": [
+        {
+          "id": "humanities-1-1",
+          "name": "BBC Learning English",
+          "url": "https://www.bbc.co.uk/learningenglish",
+          "description": "English lessons and practical language topics",
+          "type": "course",
+          "tags": [
+            "English & language learning",
+            "course"
+          ],
+          "featured": true
+        },
+        {
+          "id": "humanities-1-2",
+          "name": "British Council LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/",
+          "description": "Grammar, listening and vocabulary exercises",
+          "type": "course",
+          "tags": [
+            "English & language learning",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-1-3",
+          "name": "Purdue OWL",
+          "url": "https://owl.purdue.edu/",
+          "description": "Writing, grammar and style guidance",
+          "type": "reference",
+          "tags": [
+            "English & language learning",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-1-4",
+          "name": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/",
+          "description": "Dictionary and usage guidance",
+          "type": "reference",
+          "tags": [
+            "English & language learning",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-1-5",
+          "name": "YouGlish",
+          "url": "https://youglish.com/",
+          "description": "Pronunciation in real video contexts",
+          "type": "tool",
+          "tags": [
+            "English & language learning",
+            "tool"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-1-6",
+          "name": "LanguageTool",
+          "url": "https://languagetool.org/",
+          "description": "Writing and grammar assistant",
+          "type": "tool",
+          "tags": [
+            "English & language learning",
+            "tool"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "humanities-2",
+      "title": "Books & nonfiction",
+      "description": "Curated references for books & nonfiction.",
+      "resources": [
+        {
+          "id": "humanities-2-1",
+          "name": "Five Books",
+          "url": "https://fivebooks.com/",
+          "description": "Expert-recommended reading lists",
+          "type": "reference",
+          "tags": [
+            "Books & nonfiction",
+            "reference"
+          ],
+          "featured": true
+        },
+        {
+          "id": "humanities-2-2",
+          "name": "Open Library",
+          "url": "https://openlibrary.org/",
+          "description": "Discover and borrow books",
+          "type": "library",
+          "tags": [
+            "Books & nonfiction",
+            "library"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-2-3",
+          "name": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/",
+          "description": "Free public-domain ebooks",
+          "type": "library",
+          "tags": [
+            "Books & nonfiction",
+            "library"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-2-4",
+          "name": "Internet Archive",
+          "url": "https://archive.org/",
+          "description": "Digital collections and books",
+          "type": "library",
+          "tags": [
+            "Books & nonfiction",
+            "library"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-2-5",
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/",
+          "description": "Book lists and reader reviews",
+          "type": "community",
+          "tags": [
+            "Books & nonfiction",
+            "community"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-2-6",
+          "name": "The StoryGraph",
+          "url": "https://app.thestorygraph.com/",
+          "description": "Reading discovery and tracking",
+          "type": "tool",
+          "tags": [
+            "Books & nonfiction",
+            "tool"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "humanities-3",
+      "title": "History & civilizations",
+      "description": "Curated references for history & civilizations.",
+      "resources": [
+        {
+          "id": "humanities-3-1",
+          "name": "World History Encyclopedia",
+          "url": "https://www.worldhistory.org/",
+          "description": "Historical articles and timelines",
+          "type": "reference",
+          "tags": [
+            "History & civilizations",
+            "reference"
+          ],
+          "featured": true
+        },
+        {
+          "id": "humanities-3-2",
+          "name": "Smarthistory",
+          "url": "https://smarthistory.org/",
+          "description": "Art history from global perspectives",
+          "type": "course",
+          "tags": [
+            "History & civilizations",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-3-3",
+          "name": "Khan Academy World History",
+          "url": "https://www.khanacademy.org/humanities/world-history",
+          "description": "History lessons",
+          "type": "course",
+          "tags": [
+            "History & civilizations",
+            "course"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-3-4",
+          "name": "Fall of Civilizations",
+          "url": "https://www.youtube.com/@FallofCivilizations",
+          "description": "Long-form civilization histories",
+          "type": "youtube-channel",
+          "tags": [
+            "History & civilizations",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-3-5",
+          "name": "History Hit",
+          "url": "https://www.historyhit.com/",
+          "description": "Historical features and podcasts",
+          "type": "reference",
+          "tags": [
+            "History & civilizations",
+            "reference"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "humanities-4",
+      "title": "Geography & maps",
+      "description": "Curated references for geography & maps.",
+      "resources": [
+        {
+          "id": "humanities-4-1",
+          "name": "National Geographic",
+          "url": "https://www.nationalgeographic.com/",
+          "description": "Geography, culture and science",
+          "type": "reference",
+          "tags": [
+            "Geography & maps",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-4-2",
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/",
+          "description": "Collaborative global map",
+          "type": "tool",
+          "tags": [
+            "Geography & maps",
+            "tool"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-4-3",
+          "name": "Google Earth",
+          "url": "https://earth.google.com/web/",
+          "description": "Explore places in 3D",
+          "type": "tool",
+          "tags": [
+            "Geography & maps",
+            "tool"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-4-4",
+          "name": "Seterra",
+          "url": "https://www.geoguessr.com/vgp",
+          "description": "Geography quizzes",
+          "type": "practice",
+          "tags": [
+            "Geography & maps",
+            "practice"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-4-5",
+          "name": "Geography Now",
+          "url": "https://www.youtube.com/@GeographyNow",
+          "description": "Country-focused geography videos",
+          "type": "youtube-channel",
+          "tags": [
+            "Geography & maps",
+            "youtube-channel"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-4-6",
+          "name": "Our World in Data",
+          "url": "https://ourworldindata.org/",
+          "description": "Data-driven world trends",
+          "type": "reference",
+          "tags": [
+            "Geography & maps",
+            "reference"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "humanities-5",
+      "title": "Cinema & notable films",
+      "description": "Curated references for cinema & notable films.",
+      "resources": [
+        {
+          "id": "humanities-5-1",
+          "name": "BFI Sight and Sound Poll",
+          "url": "https://www.bfi.org.uk/sight-and-sound/greatest-films-all-time",
+          "description": "Critics and directors greatest-films lists",
+          "type": "reference",
+          "tags": [
+            "Cinema & notable films",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-5-2",
+          "name": "AFI 100 Years 100 Movies",
+          "url": "https://www.afi.com/afis-100-years-100-movies/",
+          "description": "American Film Institute classic films list",
+          "type": "reference",
+          "tags": [
+            "Cinema & notable films",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-5-3",
+          "name": "IMDb Top 250",
+          "url": "https://www.imdb.com/chart/top/",
+          "description": "Popular ranked film list",
+          "type": "reference",
+          "tags": [
+            "Cinema & notable films",
+            "reference"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-5-4",
+          "name": "Letterboxd",
+          "url": "https://letterboxd.com/",
+          "description": "Film lists, reviews and discovery",
+          "type": "community",
+          "tags": [
+            "Cinema & notable films",
+            "community"
+          ],
+          "featured": false
+        },
+        {
+          "id": "humanities-5-5",
+          "name": "Criterion Collection",
+          "url": "https://www.criterion.com/",
+          "description": "Curated world cinema and essays",
+          "type": "reference",
+          "tags": [
+            "Cinema & notable films",
+            "reference"
+          ],
+          "featured": false
+        }
+      ]
+    }
+  ],
+  "styles": []
+}
